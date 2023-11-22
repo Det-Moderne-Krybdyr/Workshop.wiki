@@ -1,1 +1,1 @@
-Vi kiggede på de to UML diagrammer, hvor vi næsten havde lavet det samme, dog gav det mening at tilføje en ventil akuator, da det specificere klassen, ligesom med sensor. Derfor lavede vi iterationen. 
+Vi kiggede på de to UML diagrammer, hvor vi næsten havde lavet det samme, dog gav det mening at tilføje en ventil akuator, da det specificere klassen, ligesom med sensor. Dog havde vi også glemt at tilføje Extends til alle vores klasser, dette blev også rettet. 
