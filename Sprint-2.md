@@ -35,3 +35,5 @@ Læs temperatur fra en temperatursensor for en given bygning eller et givent ste
 ## MålCO2Niveau: 
 
 Mål CO2-niveauet fra en CO2-sensor for en given bygning eller et givent sted i denne bygning. 
+
+<img width="452" alt="image" src="https://github.com/Det-Moderne-Krybdyr/Workshop/assets/91223742/edee23b7-46a6-42bf-937d-82c03bf0eead">
